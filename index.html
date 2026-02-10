@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Parser — Raw to Rendered</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="url(#gradient)"/>
+                    <path d="M8 12L16 17L24 12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="6" y="10" width="20" height="14" rx="2" stroke="white" stroke-width="2"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="0" y1="0" x2="32" y2="32">
+                            <stop stop-color="#FF6B6B"/>
+                            <stop offset="1" stop-color="#4ECDC4"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <h1>Email Parser</h1>
+            </div>
+            <p class="tagline">Transform raw email content into a beautifully rendered preview</p>
+        </header>
+
+        <main class="content-area">
+            <section class="pane input-pane">
+                <div class="pane-header">
+                    <h2>
+                        <span class="icon">📝</span>
+                        Raw Email Content
+                    </h2>
+                    <div class="pane-actions">
+                        <button class="btn btn-secondary" id="loadSample">Load Sample</button>
+                        <button class="btn btn-secondary" id="clearInput">Clear</button>
+                    </div>
+                </div>
+                <div class="pane-content">
+                    <textarea 
+                        id="rawInput" 
+                        placeholder="Paste your raw email content here...
+
+Include headers like:
+From: sender@example.com
+To: recipient@example.com
+Subject: Your Subject
+Content-Type: text/html; charset=utf-8
+
+And the email body..."
+                        spellcheck="false"
+                    ></textarea>
+                </div>
+                <div class="pane-footer">
+                    <button class="btn btn-primary" id="parseBtn">
+                        <span>Parse Email</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </section>
+
+            <div class="divider">
+                <div class="divider-line"></div>
+                <div class="divider-icon">→</div>
+                <div class="divider-line"></div>
+            </div>
+
+            <section class="pane output-pane">
+                <div class="pane-header">
+                    <h2>
+                        <span class="icon">📧</span>
+                        Rendered Email
+                    </h2>
+                    <div class="pane-actions">
+                        <button class="btn btn-secondary" id="toggleHeaders">Show Headers</button>
+                    </div>
+                </div>
+                <div class="pane-content">
+                    <div id="emailPreview" class="email-preview">
+                        <div class="empty-state">
+                            <div class="empty-icon">📬</div>
+                            <p>Paste raw email content and click "Parse Email" to see the rendered preview</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>Supports MIME multipart, quoted-printable, base64 attachments, and HTML content</p>
+            <p>Developed by <a href="https://github.com/davidperumalchang" target="_blank">David Perumal</a></p>
+        </footer>
+    </div>
+
+    <script src="parser.js?v=3"></script>
+    <script src="app.js?v=3"></script>
+</body>
+</html>

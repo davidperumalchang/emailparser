@@ -1,0 +1,48 @@
+From noreply@example.com  Tue Feb 10 08:08:26 2026
+Return-Path: <noreply@example.com>
+X-Original-To: reports@example.org
+Delivered-To: nobody@localhost
+Received: by mail.example.org (Postfix, from userid 65534)
+	id AABB12345678; Tue, 10 Feb 2026 08:08:26 +0000 (UTC)
+Date: Tue, 10 Feb 2026 08:08:26 +0000
+MIME-Version: 1.0
+From: noreply@example.com
+To: reports@example.org
+Subject: Monthly Account Processing Report
+Content-Transfer-Encoding: 7bit
+Content-Type: multipart/mixed; boundary=abc123boundary456def
+Message-Id: <20260210080826.AABB12345678@mail.example.org>
+
+
+--abc123boundary456def
+Date: Tue, 10 Feb 2026 08:08:26 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<h1>Monthly Account Processing Report</h1>
+<h2>Summary:</h2>
+<p>Total users processed: 2</p>
+<p>Users skipped: 0</p>
+<p>Users failed: 0</p>
+<h2>Account Updates:</h2>
+<p>Successful: 4</p>
+<p>Failed: 0</p>=
+
+--abc123boundary456def
+Date: Tue, 10 Feb 2026 08:08:26 +0000
+MIME-Version: 1.0
+Content-Type: text/csv; name=account-report-2026.csv
+Content-Transfer-Encoding: base64
+Content-Disposition: inline; filename=account-report-2026.csv
+
+dXNlcl9pZCxlbWFpbCxhY2NvdW50X2lkLHBsYXRmb3JtLHN0YXR1cyxyZXN1bHQKMTAxLGFsaWNl
+QGV4YW1wbGUuY29tLEFDQzAwMDEyMzQ1LGRlbW8sUEFTUywiUHJvY2Vzc2VkIGFjY291bnQgQUND
+MDAwMTIzNDUgKHJlc2V0IHRvIGRlZmF1bHQpIgoxMDEsYWxpY2VAZXhhbXBsZS5jb20sQUNDMDAw
+Njc4OTAsZGVtbyxQQVNTLCJQcm9jZXNzZWQgYWNjb3VudCBBQ0MwMDA2Nzg5MCAocmVzZXQgdG8g
+ZGVmYXVsdCkiCjEwMixib2JAZXhhbXBsZS5jb20sQUNDMDAwMTExMTEsZGVtbyxQQVNTLCJQcm9j
+ZXNzZWQgYWNjb3VudCBBQ0MwMDAxMTExMSAocmVzZXQgdG8gZGVmYXVsdCkiCjEwMixib2JAZXhh
+bXBsZS5jb20sQUNDMDAwMjIyMjIsZGVtbyxQQVNTLCJQcm9jZXNzZWQgYWNjb3VudCBBQ0MwMDAy
+MjIyMiAocmVzZXQgdG8gZGVmYXVsdCkiCg==
+
+--abc123boundary456def--
